@@ -1,0 +1,49 @@
+# Editors
+
+Editors are the tools developers use to write and compile their code.  They range from simple text editors (ie notepad) to complex integrated development environments (known as "IDE").  They can be completely terminal based (Vim, Emacs) or fully GUI based (VS Code).
+
+There is a time and a place for using different editors given different circumstances and types of projects, however typically it's best practice to get very familiar with one or two editors and learn how to use them very well, instead of "hopping" around trying different editors.  
+
+## Vim
+
+- **[Richard's Vim Command Inventory](/devenv/vim.wiki)**
+
+**Documentation**
+
+- [Official Vim Documentation](https://www.vim.org/docs.php): see books, help files, FAQ, Tips, Wiki, etc.
+
+**Vim Books**
+
+- [Modern Vim](https://drive.google.com/file/d/1PHA79fbiDp56D9aCHrEIdK4T_5Ein2kf/view?usp=sharing)
+- [Practical Vim](https://drive.google.com/file/d/1cvYSVUHa1qSJCOQexdknLOwy0zvdkwlO/view?usp=sharing)
+- [Learning the Vi and Vim Editors (7th Edition)](https://drive.google.com/file/d/1SV6c9ZYMEVuIOGTuD-7QMKHEpS7UdMA_/view?usp=sharing)
+
+**Vim Tutorials**
+
+MIT Lecture: Intro to Vim: | [Video](https://youtu.be/a6Q8Na575qc) | [Notes](https://missing.csail.mit.edu/2020/editors/) |
+
+Thoughtbot |[Navigation](https://youtu.be/Qem8cpbJeYc) | [Mastering Vim](https://youtu.be/wlR5gYd6um0) | [Vim in a Week](https://www.youtu.be/NUO4JEtkDw) | [Completion](https://youtu.be/3TX3kV3TICU) | [Full Playlist](https://www.youtube.com/playlist?list=PL8tzorAO7s0jy7DQ3Q0FwF3BnXGQnDirs)|
+
+Distrotube |[Part 1](https://youtu.be/ER5JYFKkYDg) | [Part 2](https://youtu.be/tExTz7GnpdQ) | [Command Mode](https://youtu.be/tExTz7GnpdQ) | [Splits](https://youtu.be/Zir28KFCSQw)| 
+
+[Youtube Channel](https://www.youtube.com/channel/UC8ENHE5xdFSwx71u3fDH5Xw)
+[Resource List](https://github.com/kevinSuttle/learn-vim)
+
+**Vim Keybindings**
+
+- [Website](https://vim.rtorr.com/)
+- [Poster](https://i.imgur.com/YLInLlY.png)
+- [Movement Keys](https://i.imgur.com/CjREO9t.png)
+- [Reddit](https://www.reddit.com/search/?q=title%3Acheatsheet%20subreddit%3Avim&sort=top) 
+- [iBhagwan's cheat sheet](https://github.com/ibhagwan/dots/blob/master/README-vim.md)
+- [Text Reference](https://github.com/LeCoupa/awesome-cheatsheets/blob/master/tools/vim.txt)
+- [Wallpaper](https://i.redd.it/97r2vp1hxk121.jpg)
+
+
+## NeoVim
+
+- [Official Neovim Documentation](https://neovim.io/doc/): see user manual, FAQ.
+
+
+## VS Code
+
