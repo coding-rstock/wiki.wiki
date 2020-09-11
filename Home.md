@@ -10,7 +10,7 @@ I welcome and appreciate any and all critical feedback to improve this wiki, and
 ---
 
 - The Fundamentals
-- [The Developer Environment](/devenv/dmain.wiki)
+- [The Developer Environment](/devenv/dmain.md)
 - Computer Languages
 - [Resources](/resources/rmain.wiki)
 
