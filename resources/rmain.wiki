@@ -1,7 +1,7 @@
 # Developer Resources
 ---
 
-These are general dev resources that cover a wide variety of topics.
+These are general developer resources that cover a wide variety of topics.
 
 ### Main 
 ---

@@ -12,7 +12,10 @@ I welcome and appreciate any and all critical feedback to improve this wiki, and
 - The Fundamentals
 - [The Developer Environment](/devenv/dmain.md)
 - Computer Languages
+- Software Development
 - [Resources](/resources/rmain.wiki)
+- [Arch Linux Build](/arch/arch.md)
+
 
 ### Current Workspace
 ---
